@@ -1,3 +1,4 @@
 interface:
-  display_name: "短视频卖点表达编导"
+  display_name: "豌豆短视频卖点助手"
   short_description: "把产品服务卖点转成可拍短视频脚本和评论区私信承接话术"
+  default_prompt: "使用 $wandou-video-selling-points，帮我提炼这个产品的卖点，并整理成一条可拍的 60 秒短视频脚本。"

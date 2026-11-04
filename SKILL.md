@@ -1,9 +1,9 @@
 ---
-name: short-video-selling-points
+name: wandou-video-selling-points
 description: Use when turning a product, service, course, resource pack, tool, or personal offer into concrete selling-point expression, short-video hooks, objections, scripts, and comment/private-message follow-up copy. Do not use for generic copywriting that is not about clarifying a sellable offer.
 ---
 
-# 短视频卖点表达编导
+# 豌豆短视频卖点助手
 
 Use this skill to help a user turn an offer that sounds like a brochure or hard ad into concrete, user-centered selling-point expression and a shootable 60-second short-video plan.
 
