@@ -1,10 +1,10 @@
-# 豌豆短视频卖点
+# WD 短视频卖点
 
-作者：豌豆
+作者：WD
 
 把产品、服务、课程或资料包的特点，整理成用户听得懂的卖点，再写成能照着拍的短视频脚本。
 
-英文标识：`wandou-maidian`。其中 `wandou` 是“豌豆”，`maidian` 是“卖点”的拼音。
+英文标识：`wd-maidian`。其中 `wd` 是 WD 的小写标识，`maidian` 是“卖点”的拼音。
 
 ## 适合什么时候用
 
@@ -33,12 +33,12 @@
 
 ### 方式一：安装到支持 Skill 的 AI 工具
 
-下载本仓库：点击页面上的 **Code → Download ZIP**，解压后，将文件夹命名为 `wandou-maidian`。
+下载本仓库：点击页面上的 **Code → Download ZIP**，解压后，将文件夹命名为 `wd-maidian`。
 
 以 Codex 为例，把整个文件夹放到：
 
 ```text
-~/.codex/skills/wandou-maidian/
+~/.codex/skills/wd-maidian/
 ```
 
 文件夹内应直接包含 `SKILL.md`、`agents/` 和 `references/`，避免多套一层文件夹。其他支持 Skill 的工具，按各自要求放入对应目录。
@@ -46,7 +46,7 @@
 熟悉命令行的用户也可以执行：
 
 ```bash
-git clone https://github.com/david-dy2026/wandou-maidian.git ~/.codex/skills/wandou-maidian
+git clone https://github.com/david-dy2026/wd-maidian.git ~/.codex/skills/wd-maidian
 ```
 
 如果目标文件夹已经存在，先备份自己的修改，再更新已有安装。重新打开会话后，确认工具能识别这个 Skill。
@@ -66,7 +66,7 @@ git clone https://github.com/david-dy2026/wandou-maidian.git ~/.codex/skills/wan
 安装后，在对话中发送：
 
 ```text
-使用 $wandou-maidian。
+使用 $wd-maidian。
 我的产品是：【填写你的产品或服务】。
 帮我把卖点说清楚，再写一条能照着拍的 60 秒短视频脚本。
 全程用中文。没有提供的产品事实请标为待确认。
@@ -79,7 +79,7 @@ git clone https://github.com/david-dy2026/wandou-maidian.git ~/.codex/skills/wan
 把下面方括号里的内容换成自己的信息；不知道的写“待确认”。
 
 ```text
-使用 $wandou-maidian，按以下真实信息帮我整理卖点：
+使用 $wd-maidian，按以下真实信息帮我整理卖点：
 
 产品、服务或课程：【是什么，具体包含什么】
 主要面向谁：【哪类人，在什么情况下需要】
@@ -97,7 +97,7 @@ git clone https://github.com/david-dy2026/wandou-maidian.git ~/.codex/skills/wan
 以下仅示范如何填写信息，不代表真实产品效果。请换成你实际提供的服务。
 
 ```text
-使用 $wandou-maidian。
+使用 $wd-maidian。
 
 我的服务是简历修改，包含梳理已有经历、调整结构和修改表达。
 面向正在找工作的职场人。
@@ -113,18 +113,18 @@ git clone https://github.com/david-dy2026/wandou-maidian.git ~/.codex/skills/wan
 ## 只需要一部分时怎么说
 
 ```text
-用豌豆短视频卖点，只帮我提炼 3 个一句话卖点，先不写脚本。
+用 WD 短视频卖点，只帮我提炼 3 个一句话卖点，先不写脚本。
 ```
 
 ```text
-用豌豆短视频卖点，帮我把下面的产品介绍改成 5 个短视频开场。
+用 WD 短视频卖点，帮我把下面的产品介绍改成 5 个短视频开场。
 ```
 
 ```text
 这版脚本太像广告了。请根据我已经提供的事实，把台词改得更口语化，画面改成我一个人就能拍的。
 ```
 
-如果 AI 没有识别中文名称，改用完整标识 `$wandou-maidian`，或直接提供 `SKILL.md`。
+如果 AI 没有识别中文名称，改用完整标识 `$wd-maidian`，或直接提供 `SKILL.md`。
 
 ## 使用前后需要知道的事
 
@@ -140,3 +140,7 @@ git clone https://github.com/david-dy2026/wandou-maidian.git ~/.codex/skills/wan
 - [agents/openai.yaml](./agents/openai.yaml)：Codex 中的显示名称和默认调用示例。
 - [references/selling-point-structure.md](./references/selling-point-structure.md)：卖点表达方法说明。
 - [references/test-steps.md](./references/test-steps.md)：试用步骤与结果检查标准。
+
+## 已安装旧版的用户
+
+如果已经安装旧版，请将本机 Skill 文件夹更新为 `wd-maidian`，并使用本仓库最新版文件。后续按上面的新名称调用。
